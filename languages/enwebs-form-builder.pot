@@ -1,0 +1,1633 @@
+# Copyright (C) 2026 Enwebs Estudios
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Enwebs Form Builder 1.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/enwebs-form-builder\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-15T23:42:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: enwebs-form-builder\n"
+
+#. Plugin Name of the plugin
+#: enwebs-form-builder.php
+#: includes/builders/class-enforms-bricks-element.php:17
+#: includes/builders/class-enforms-divi-module.php:16
+#: includes/builders/class-enforms-elementor-widget.php:17
+#: includes/builders/enforms-beaver/enforms-beaver.php:14
+#: includes/class-enforms-admin.php:80
+#: includes/class-enforms-block.php:23
+#: includes/class-enforms-block.php:47
+#: includes/class-enforms-builders.php:216
+msgid "Enwebs Form Builder"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: enwebs-form-builder.php
+msgid "https://enwebs.net/free-tools/enwebs-form-builder"
+msgstr ""
+
+#. Description of the plugin
+#: enwebs-form-builder.php
+msgid "Drag and drop form builder: contact, quote and survey forms with entries in your dashboard, email notifications, auto-replies, spam protection and ready-made templates."
+msgstr ""
+
+#. Author of the plugin
+#: enwebs-form-builder.php
+msgid "Enwebs Estudios"
+msgstr ""
+
+#. Author URI of the plugin
+#: enwebs-form-builder.php
+msgid "https://enwebs.net"
+msgstr ""
+
+#: includes/builders/class-enforms-bricks-element.php:27
+#: includes/builders/class-enforms-divi-module.php:22
+#: includes/builders/class-enforms-divi-module.php:37
+#: includes/builders/class-enforms-elementor-widget.php:41
+#: includes/builders/class-enforms-elementor-widget.php:42
+#: includes/class-enforms-admin.php:167
+#: includes/class-enforms-block.php:52
+#: includes/class-enforms-builders.php:81
+#: includes/class-enforms-builders.php:88
+#: includes/class-enforms-builders.php:152
+#: includes/class-enforms-builders.php:155
+#: includes/class-enforms-builders.php:224
+#: includes/class-enforms-forms.php:21
+#: views/builder.php:35
+#: views/entries.php:66
+#: views/forms.php:29
+msgid "Form"
+msgstr ""
+
+#: includes/builders/class-enforms-bricks-element.php:30
+#: includes/class-enforms-block.php:48
+#: includes/class-enforms-builders.php:30
+#: includes/class-enforms-builders.php:146
+#: includes/class-enforms-builders.php:211
+msgid "Choose a form"
+msgstr ""
+
+#: includes/builders/class-enforms-bricks-element.php:34
+#: includes/builders/class-enforms-divi-module.php:45
+#: includes/builders/class-enforms-elementor-widget.php:43
+#: includes/class-enforms-block.php:51
+#: includes/class-enforms-builders.php:94
+#: includes/class-enforms-builders.php:154
+#: includes/class-enforms-builders.php:231
+msgid "Show the form name"
+msgstr ""
+
+#: includes/builders/class-enforms-bricks-element.php:47
+msgid "Choose a form in the element settings."
+msgstr ""
+
+#: includes/builders/class-enforms-divi-module.php:48
+#: includes/class-enforms-builders.php:96
+#: includes/class-enforms-builders.php:233
+#: includes/class-enforms-fields.php:339
+#: includes/class-enforms-templates.php:58
+msgid "No"
+msgstr ""
+
+#: includes/builders/class-enforms-divi-module.php:48
+#: includes/class-enforms-admin.php:219
+#: includes/class-enforms-builders.php:96
+#: includes/class-enforms-builders.php:233
+#: includes/class-enforms-fields.php:339
+#: includes/class-enforms-templates.php:58
+msgid "Yes"
+msgstr ""
+
+#: includes/builders/enforms-beaver/enforms-beaver.php:15
+#: includes/class-enforms-builders.php:156
+#: includes/class-enforms-builders.php:220
+msgid "Show a form made with Enwebs Form Builder"
+msgstr ""
+
+#: includes/builders/enforms-beaver/enforms-beaver.php:16
+msgid "Basic"
+msgstr ""
+
+#: includes/class-enforms-admin.php:41
+msgid "Logic & steps"
+msgstr ""
+
+#: includes/class-enforms-admin.php:43
+msgid "Smarter forms"
+msgstr ""
+
+#: includes/class-enforms-admin.php:45
+msgid "Conditional logic: show or hide fields depending on the answers"
+msgstr ""
+
+#: includes/class-enforms-admin.php:46
+msgid "Multi-step forms with a progress bar"
+msgstr ""
+
+#: includes/class-enforms-admin.php:47
+msgid "File uploads, star rating, signature and address fields"
+msgstr ""
+
+#: includes/class-enforms-admin.php:48
+msgid "Close a form on a date or after a number of entries"
+msgstr ""
+
+#: includes/class-enforms-admin.php:50
+msgid "If… then…"
+msgstr ""
+
+#: includes/class-enforms-admin.php:50
+msgid "Step 1 of 3"
+msgstr ""
+
+#: includes/class-enforms-admin.php:50
+msgid "File upload"
+msgstr ""
+
+#: includes/class-enforms-admin.php:50
+msgid "Rating"
+msgstr ""
+
+#: includes/class-enforms-admin.php:53
+msgid "Integrations"
+msgstr ""
+
+#: includes/class-enforms-admin.php:55
+msgid "Send entries to your tools"
+msgstr ""
+
+#: includes/class-enforms-admin.php:57
+msgid "Webhooks for Zapier, Make and n8n"
+msgstr ""
+
+#: includes/class-enforms-admin.php:58
+msgid "Mailchimp, Brevo and other email lists"
+msgstr ""
+
+#: includes/class-enforms-admin.php:59
+msgid "Entry statistics and conversion per form"
+msgstr ""
+
+#: includes/class-enforms-admin.php:61
+msgid "Statistics"
+msgstr ""
+
+#: includes/class-enforms-admin.php:66
+#: views/suite.php:43
+msgid "One license, every Pro feature"
+msgstr ""
+
+#: includes/class-enforms-admin.php:68
+msgid "Enwebs Form Builder: conditional logic, steps, uploads and integrations"
+msgstr ""
+
+#: includes/class-enforms-admin.php:69
+msgid "EnMail, EnMigrate, EnLogin and EnAdmin UI Pro features"
+msgstr ""
+
+#: includes/class-enforms-admin.php:70
+msgid "Automatic updates and priority support"
+msgstr ""
+
+#: includes/class-enforms-admin.php:80
+msgid "Form Builder"
+msgstr ""
+
+#: includes/class-enforms-admin.php:81
+#: views/builder.php:12
+#: views/builder.php:15
+#: views/entries.php:34
+msgid "All forms"
+msgstr ""
+
+#: includes/class-enforms-admin.php:82
+msgid "Add new"
+msgstr ""
+
+#: includes/class-enforms-admin.php:83
+#: views/entries.php:27
+#: views/entry.php:38
+#: views/forms.php:31
+msgid "Entries"
+msgstr ""
+
+#: includes/class-enforms-admin.php:85
+msgid "Edit form"
+msgstr ""
+
+#: includes/class-enforms-admin.php:89
+#: views/settings.php:16
+msgid "Settings"
+msgstr ""
+
+#: includes/class-enforms-admin.php:90
+#: includes/class-enforms-admin.php:277
+#: views/help.php:11
+msgid "Help"
+msgstr ""
+
+#: includes/class-enforms-admin.php:115
+#: includes/class-enforms-forms.php:21
+#: views/forms.php:15
+msgid "Forms"
+msgstr ""
+
+#: includes/class-enforms-admin.php:116
+msgid "Docs"
+msgstr ""
+
+#: includes/class-enforms-admin.php:129
+msgid "Copied!"
+msgstr ""
+
+#: includes/class-enforms-admin.php:130
+msgid "Delete this form and all its entries? This cannot be undone."
+msgstr ""
+
+#: includes/class-enforms-admin.php:131
+msgid "Apply to the selected entries?"
+msgstr ""
+
+#: includes/class-enforms-admin.php:161
+msgid "Saved"
+msgstr ""
+
+#: includes/class-enforms-admin.php:162
+msgid "Saving…"
+msgstr ""
+
+#: includes/class-enforms-admin.php:163
+#: includes/class-enforms-admin.php:364
+msgid "The form could not be saved."
+msgstr ""
+
+#: includes/class-enforms-admin.php:164
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/class-enforms-admin.php:165
+msgid "Drag fields here, or click them on the left."
+msgstr ""
+
+#: includes/class-enforms-admin.php:166
+#: views/builder.php:34
+msgid "Field"
+msgstr ""
+
+#: includes/class-enforms-admin.php:168
+#: views/builder.php:36
+msgid "Emails"
+msgstr ""
+
+#: includes/class-enforms-admin.php:169
+msgid "Click a field in the form to edit it."
+msgstr ""
+
+#: includes/class-enforms-admin.php:170
+msgid "Label"
+msgstr ""
+
+#: includes/class-enforms-admin.php:171
+msgid "Placeholder"
+msgstr ""
+
+#: includes/class-enforms-admin.php:172
+msgid "Help text"
+msgstr ""
+
+#: includes/class-enforms-admin.php:173
+msgid "Required"
+msgstr ""
+
+#: includes/class-enforms-admin.php:174
+msgid "Hide the label"
+msgstr ""
+
+#: includes/class-enforms-admin.php:175
+msgid "Width"
+msgstr ""
+
+#: includes/class-enforms-admin.php:176
+msgid "Full"
+msgstr ""
+
+#: includes/class-enforms-admin.php:177
+msgid "Half"
+msgstr ""
+
+#: includes/class-enforms-admin.php:178
+msgid "Third"
+msgstr ""
+
+#: includes/class-enforms-admin.php:179
+msgid "Two thirds"
+msgstr ""
+
+#: includes/class-enforms-admin.php:180
+msgid "Options (one per line)"
+msgstr ""
+
+#: includes/class-enforms-admin.php:181
+msgid "Option"
+msgstr ""
+
+#: includes/class-enforms-admin.php:182
+msgid "Show options side by side"
+msgstr ""
+
+#: includes/class-enforms-admin.php:183
+msgid "Default value"
+msgstr ""
+
+#: includes/class-enforms-admin.php:184
+msgid "Also {user_email}, {user_name}, {page_title}, {page_url} or {query:param}."
+msgstr ""
+
+#: includes/class-enforms-admin.php:185
+msgid "CSS classes"
+msgstr ""
+
+#: includes/class-enforms-admin.php:186
+#: includes/class-enforms-fields.php:29
+msgid "Text"
+msgstr ""
+
+#: includes/class-enforms-admin.php:187
+msgid "Links: [text](https://…)"
+msgstr ""
+
+#: includes/class-enforms-admin.php:188
+msgid "Minimum"
+msgstr ""
+
+#: includes/class-enforms-admin.php:189
+msgid "Maximum"
+msgstr ""
+
+#: includes/class-enforms-admin.php:190
+msgid "Maximum characters"
+msgstr ""
+
+#: includes/class-enforms-admin.php:191
+msgid "Rows"
+msgstr ""
+
+#: includes/class-enforms-admin.php:192
+msgid "Format"
+msgstr ""
+
+#: includes/class-enforms-admin.php:193
+msgid "First and last name"
+msgstr ""
+
+#: includes/class-enforms-admin.php:194
+msgid "A single field"
+msgstr ""
+
+#: includes/class-enforms-admin.php:195
+msgid "Field ID"
+msgstr ""
+
+#: includes/class-enforms-admin.php:196
+#: views/forms.php:56
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-enforms-admin.php:197
+#: views/entries.php:101
+#: views/entry.php:122
+#: views/forms.php:61
+msgid "Delete"
+msgstr ""
+
+#: includes/class-enforms-admin.php:198
+msgid "Button text"
+msgstr ""
+
+#: includes/class-enforms-admin.php:199
+msgid "After sending"
+msgstr ""
+
+#: includes/class-enforms-admin.php:200
+msgid "Show a message"
+msgstr ""
+
+#: includes/class-enforms-admin.php:201
+msgid "Go to a page"
+msgstr ""
+
+#: includes/class-enforms-admin.php:202
+#: includes/class-enforms-templates.php:32
+msgid "Message"
+msgstr ""
+
+#: includes/class-enforms-admin.php:203
+msgid "Page address"
+msgstr ""
+
+#: includes/class-enforms-admin.php:204
+msgid "Hide the form after sending"
+msgstr ""
+
+#: includes/class-enforms-admin.php:205
+msgid "Style"
+msgstr ""
+
+#: includes/class-enforms-admin.php:206
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-enforms-admin.php:207
+msgid "Save entries in the dashboard"
+msgstr ""
+
+#: includes/class-enforms-admin.php:208
+msgid "Email to you"
+msgstr ""
+
+#: includes/class-enforms-admin.php:209
+msgid "Send me an email for each entry"
+msgstr ""
+
+#: includes/class-enforms-admin.php:210
+msgid "Send to"
+msgstr ""
+
+#: includes/class-enforms-admin.php:211
+#: includes/class-enforms-templates.php:32
+#: includes/class-enforms-templates.php:95
+msgid "Subject"
+msgstr ""
+
+#: includes/class-enforms-admin.php:212
+msgid "Reply-To (email field)"
+msgstr ""
+
+#: includes/class-enforms-admin.php:213
+msgid "None"
+msgstr ""
+
+#: includes/class-enforms-admin.php:214
+msgid "From name"
+msgstr ""
+
+#: includes/class-enforms-admin.php:215
+msgid "Auto-reply to the visitor"
+msgstr ""
+
+#: includes/class-enforms-admin.php:216
+msgid "Send a copy to the person who fills in the form"
+msgstr ""
+
+#: includes/class-enforms-admin.php:217
+msgid "Their email field"
+msgstr ""
+
+#: includes/class-enforms-admin.php:218
+#: views/help.php:33
+msgid "Smart tags"
+msgstr ""
+
+#: includes/class-enforms-admin.php:220
+#: includes/class-enforms-fields.php:133
+msgid "Choose…"
+msgstr ""
+
+#: includes/class-enforms-admin.php:221
+#: includes/class-enforms-fields.php:159
+#: includes/class-enforms-templates.php:68
+msgid "First name"
+msgstr ""
+
+#: includes/class-enforms-admin.php:222
+#: includes/class-enforms-fields.php:160
+msgid "Last name"
+msgstr ""
+
+#: includes/class-enforms-admin.php:223
+msgid "Need conditional logic, steps or file uploads?"
+msgstr ""
+
+#: includes/class-enforms-admin.php:224
+msgid "See Enwebs Suite Pro"
+msgstr ""
+
+#: includes/class-enforms-admin.php:254
+msgid "Enwebs Form Builder sections"
+msgstr ""
+
+#: includes/class-enforms-admin.php:277
+msgid "Plugin website"
+msgstr ""
+
+#: includes/class-enforms-admin.php:299
+#: includes/class-enforms-admin.php:360
+#: includes/class-enforms-admin.php:440
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-enforms-admin.php:386
+msgid "Form duplicated."
+msgstr ""
+
+#: includes/class-enforms-admin.php:386
+msgid "The form could not be duplicated."
+msgstr ""
+
+#: includes/class-enforms-admin.php:396
+msgid "Form deleted."
+msgstr ""
+
+#: includes/class-enforms-admin.php:417
+msgid "Done."
+msgstr ""
+
+#: includes/class-enforms-admin.php:426
+msgid "Entry deleted."
+msgstr ""
+
+#: includes/class-enforms-admin.php:435
+msgid "Saved."
+msgstr ""
+
+#: includes/class-enforms-admin.php:450
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-enforms-block.php:49
+msgid "You have no forms yet."
+msgstr ""
+
+#: includes/class-enforms-block.php:50
+msgid "Create a form"
+msgstr ""
+
+#: includes/class-enforms-builders.php:153
+msgid "Choose the form to show."
+msgstr ""
+
+#: includes/class-enforms-builders.php:178
+msgid "Choose a form in the module settings."
+msgstr ""
+
+#: includes/class-enforms-builders.php:179
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-enforms-builders.php:219
+msgid "Content"
+msgstr ""
+
+#. translators: %d: entry number
+#: includes/class-enforms-entries.php:234
+#: views/entry.php:35
+msgid "Entry"
+msgstr ""
+
+#: includes/class-enforms-entries.php:234
+#: includes/class-enforms-fields.php:36
+#: views/entries.php:67
+#: views/entry.php:105
+msgid "Date"
+msgstr ""
+
+#: includes/class-enforms-entries.php:238
+#: includes/class-enforms-templates.php:97
+#: views/entry.php:106
+msgid "Page"
+msgstr ""
+
+#: includes/class-enforms-fields.php:21
+msgid "Basic fields"
+msgstr ""
+
+#: includes/class-enforms-fields.php:22
+msgid "Choices"
+msgstr ""
+
+#: includes/class-enforms-fields.php:23
+msgid "Layout"
+msgstr ""
+
+#: includes/class-enforms-fields.php:30
+#: includes/class-enforms-templates.php:18
+#: includes/class-enforms-templates.php:69
+msgid "Email"
+msgstr ""
+
+#: includes/class-enforms-fields.php:31
+#: includes/class-enforms-templates.php:17
+msgid "Name"
+msgstr ""
+
+#: includes/class-enforms-fields.php:32
+#: includes/class-enforms-templates.php:19
+msgid "Phone"
+msgstr ""
+
+#: includes/class-enforms-fields.php:33
+msgid "Paragraph"
+msgstr ""
+
+#: includes/class-enforms-fields.php:34
+msgid "Number"
+msgstr ""
+
+#: includes/class-enforms-fields.php:35
+msgid "Website"
+msgstr ""
+
+#: includes/class-enforms-fields.php:37
+msgid "Time"
+msgstr ""
+
+#: includes/class-enforms-fields.php:38
+msgid "Hidden"
+msgstr ""
+
+#: includes/class-enforms-fields.php:39
+msgid "Dropdown"
+msgstr ""
+
+#: includes/class-enforms-fields.php:40
+msgid "Single choice"
+msgstr ""
+
+#: includes/class-enforms-fields.php:41
+msgid "Multiple choice"
+msgstr ""
+
+#: includes/class-enforms-fields.php:42
+#: includes/class-enforms-templates.php:70
+msgid "Consent"
+msgstr ""
+
+#: includes/class-enforms-fields.php:43
+msgid "Heading"
+msgstr ""
+
+#: includes/class-enforms-fields.php:44
+msgid "Text block"
+msgstr ""
+
+#: includes/class-enforms-fields.php:45
+msgid "Divider"
+msgstr ""
+
+#: includes/class-enforms-fields.php:283
+msgid "Please accept to continue."
+msgstr ""
+
+#: includes/class-enforms-fields.php:283
+#: includes/class-enforms-render.php:39
+msgid "This field is required."
+msgstr ""
+
+#: includes/class-enforms-fields.php:289
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-enforms-fields.php:291
+msgid "Enter a valid web address, starting with https://"
+msgstr ""
+
+#: includes/class-enforms-fields.php:294
+msgid "Enter a number."
+msgstr ""
+
+#. translators: %s: minimum
+#: includes/class-enforms-fields.php:298
+msgid "The minimum is %s."
+msgstr ""
+
+#. translators: %s: maximum
+#: includes/class-enforms-fields.php:302
+msgid "The maximum is %s."
+msgstr ""
+
+#: includes/class-enforms-fields.php:306
+msgid "Enter a valid phone number."
+msgstr ""
+
+#: includes/class-enforms-fields.php:308
+msgid "Enter a valid date."
+msgstr ""
+
+#: includes/class-enforms-fields.php:310
+msgid "Enter a valid time."
+msgstr ""
+
+#: includes/class-enforms-fields.php:313
+msgid "Choose one of the options."
+msgstr ""
+
+#: includes/class-enforms-fields.php:316
+msgid "Enter your first and last name."
+msgstr ""
+
+#. translators: %d: characters
+#: includes/class-enforms-fields.php:321
+msgid "Use at most %d characters."
+msgstr ""
+
+#: includes/class-enforms-forms.php:34
+msgid "Send"
+msgstr ""
+
+#: includes/class-enforms-forms.php:36
+msgid "Thank you! We received your message and will reply soon."
+msgstr ""
+
+#: includes/class-enforms-forms.php:45
+msgid "New entry: {form_name}"
+msgstr ""
+
+#: includes/class-enforms-forms.php:53
+msgid "We received your message"
+msgstr ""
+
+#: includes/class-enforms-forms.php:54
+msgid ""
+"Hi,\n"
+"\n"
+"Thank you for writing to us. This is a copy of what you sent:\n"
+"\n"
+"{all_fields}\n"
+"\n"
+"{site_name}"
+msgstr ""
+
+#: includes/class-enforms-forms.php:109
+#: includes/class-enforms-templates.php:142
+msgid "Untitled form"
+msgstr ""
+
+#. translators: %s: form name
+#: includes/class-enforms-forms.php:223
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/class-enforms-render.php:22
+msgid "Modern"
+msgstr ""
+
+#: includes/class-enforms-render.php:23
+msgid "Classic"
+msgstr ""
+
+#: includes/class-enforms-render.php:24
+msgid "Rounded"
+msgstr ""
+
+#: includes/class-enforms-render.php:25
+msgid "Minimal"
+msgstr ""
+
+#: includes/class-enforms-render.php:26
+msgid "Dark"
+msgstr ""
+
+#: includes/class-enforms-render.php:27
+msgid "Use my theme's styles"
+msgstr ""
+
+#: includes/class-enforms-render.php:40
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-enforms-render.php:41
+#: includes/class-enforms-render.php:111
+#: includes/class-enforms-submit.php:123
+msgid "Please check the fields marked in red."
+msgstr ""
+
+#: includes/class-enforms-render.php:42
+msgid "Sending…"
+msgstr ""
+
+#: includes/class-enforms-render.php:71
+msgid "Enwebs Form Builder: this form does not exist."
+msgstr ""
+
+#: includes/class-enforms-render.php:152
+msgid "This preview link has expired. Open the preview again from the form builder."
+msgstr ""
+
+#: includes/class-enforms-render.php:167
+msgid "Preview: only you can see this page. Entries sent from here are saved like any other."
+msgstr ""
+
+#: includes/class-enforms-spam.php:29
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/class-enforms-spam.php:62
+msgid "Your message could not be sent."
+msgstr ""
+
+#: includes/class-enforms-spam.php:65
+msgid "That was very fast. Please wait a moment and try again."
+msgstr ""
+
+#: includes/class-enforms-spam.php:74
+msgid "Please complete the security check."
+msgstr ""
+
+#: includes/class-enforms-spam.php:83
+msgid "The security check failed. Please try again."
+msgstr ""
+
+#: includes/class-enforms-submit.php:63
+msgid "This form is no longer available."
+msgstr ""
+
+#: includes/class-enforms-submit.php:68
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-enforms-submit.php:71
+msgid "Please reload the page and try again."
+msgstr ""
+
+#: includes/class-enforms-submit.php:74
+msgid "Too many messages in a short time. Please try again later."
+msgstr ""
+
+#: includes/class-enforms-submit.php:212
+msgid "Open the entry"
+msgstr ""
+
+#: includes/class-enforms-tags.php:14
+msgid "Every answer"
+msgstr ""
+
+#: includes/class-enforms-tags.php:15
+msgid "One answer (use the field ID)"
+msgstr ""
+
+#: includes/class-enforms-tags.php:16
+#: views/builder.php:16
+msgid "Form name"
+msgstr ""
+
+#: includes/class-enforms-tags.php:17
+msgid "Site name"
+msgstr ""
+
+#: includes/class-enforms-tags.php:18
+msgid "Site address"
+msgstr ""
+
+#: includes/class-enforms-tags.php:19
+msgid "Administrator email"
+msgstr ""
+
+#: includes/class-enforms-tags.php:20
+msgid "Date and time"
+msgstr ""
+
+#: includes/class-enforms-tags.php:21
+msgid "Page of the form"
+msgstr ""
+
+#: includes/class-enforms-tags.php:22
+msgid "Visitor IP"
+msgstr ""
+
+#: includes/class-enforms-tags.php:23
+msgid "Entry number"
+msgstr ""
+
+#: includes/class-enforms-tags.php:24
+msgid "Link to the entry"
+msgstr ""
+
+#: includes/class-enforms-templates.php:20
+#: views/settings.php:53
+msgid "Privacy"
+msgstr ""
+
+#: includes/class-enforms-templates.php:20
+msgid "I agree that my data is stored to answer my request."
+msgstr ""
+
+#: includes/class-enforms-templates.php:23
+msgid "Blank form"
+msgstr ""
+
+#: includes/class-enforms-templates.php:25
+msgid "Start from scratch."
+msgstr ""
+
+#: includes/class-enforms-templates.php:29
+msgid "Contact"
+msgstr ""
+
+#: includes/class-enforms-templates.php:31
+msgid "Name, email, subject and message."
+msgstr ""
+
+#: includes/class-enforms-templates.php:36
+msgid "Quote request"
+msgstr ""
+
+#: includes/class-enforms-templates.php:38
+msgid "Service, budget, deadline and details."
+msgstr ""
+
+#: includes/class-enforms-templates.php:41
+msgid "Company"
+msgstr ""
+
+#: includes/class-enforms-templates.php:42
+#: includes/class-enforms-templates.php:56
+msgid "Service"
+msgstr ""
+
+#: includes/class-enforms-templates.php:42
+msgid "Web design"
+msgstr ""
+
+#: includes/class-enforms-templates.php:42
+msgid "Online store"
+msgstr ""
+
+#: includes/class-enforms-templates.php:42
+msgid "Maintenance"
+msgstr ""
+
+#: includes/class-enforms-templates.php:42
+msgid "Other"
+msgstr ""
+
+#: includes/class-enforms-templates.php:43
+msgid "Budget"
+msgstr ""
+
+#: includes/class-enforms-templates.php:43
+msgid "Less than $500"
+msgstr ""
+
+#: includes/class-enforms-templates.php:43
+msgid "More than $5,000"
+msgstr ""
+
+#: includes/class-enforms-templates.php:44
+msgid "Ideal date"
+msgstr ""
+
+#: includes/class-enforms-templates.php:45
+msgid "Tell us about your project"
+msgstr ""
+
+#: includes/class-enforms-templates.php:48
+msgid "Request a quote"
+msgstr ""
+
+#: includes/class-enforms-templates.php:51
+msgid "Customer feedback"
+msgstr ""
+
+#: includes/class-enforms-templates.php:53
+msgid "Satisfaction, what to improve and recommendation."
+msgstr ""
+
+#: includes/class-enforms-templates.php:55
+msgid "How satisfied are you?"
+msgstr ""
+
+#: includes/class-enforms-templates.php:56
+msgid "What did you like?"
+msgstr ""
+
+#: includes/class-enforms-templates.php:56
+msgid "Quality"
+msgstr ""
+
+#: includes/class-enforms-templates.php:56
+msgid "Price"
+msgstr ""
+
+#: includes/class-enforms-templates.php:56
+msgid "Speed"
+msgstr ""
+
+#: includes/class-enforms-templates.php:57
+msgid "What could we improve?"
+msgstr ""
+
+#: includes/class-enforms-templates.php:58
+msgid "Would you recommend us?"
+msgstr ""
+
+#: includes/class-enforms-templates.php:58
+msgid "Maybe"
+msgstr ""
+
+#: includes/class-enforms-templates.php:59
+msgid "Email (optional)"
+msgstr ""
+
+#: includes/class-enforms-templates.php:61
+msgid "Send feedback"
+msgstr ""
+
+#: includes/class-enforms-templates.php:64
+msgid "Newsletter signup"
+msgstr ""
+
+#: includes/class-enforms-templates.php:66
+msgid "Email and name, ready for a sidebar or footer."
+msgstr ""
+
+#: includes/class-enforms-templates.php:69
+msgid "Your email"
+msgstr ""
+
+#: includes/class-enforms-templates.php:70
+msgid "I want to receive news and offers. I can unsubscribe at any time."
+msgstr ""
+
+#: includes/class-enforms-templates.php:72
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-enforms-templates.php:72
+msgid "You are in! Check your inbox."
+msgstr ""
+
+#: includes/class-enforms-templates.php:75
+msgid "Appointment request"
+msgstr ""
+
+#: includes/class-enforms-templates.php:77
+msgid "Preferred date, time and reason."
+msgstr ""
+
+#: includes/class-enforms-templates.php:80
+msgid "Preferred date"
+msgstr ""
+
+#: includes/class-enforms-templates.php:81
+msgid "Preferred time"
+msgstr ""
+
+#: includes/class-enforms-templates.php:82
+msgid "Reason for the appointment"
+msgstr ""
+
+#: includes/class-enforms-templates.php:85
+msgid "Request appointment"
+msgstr ""
+
+#: includes/class-enforms-templates.php:88
+msgid "Support ticket"
+msgstr ""
+
+#: includes/class-enforms-templates.php:90
+msgid "Priority, product and description of the problem."
+msgstr ""
+
+#: includes/class-enforms-templates.php:93
+msgid "Order or account number"
+msgstr ""
+
+#: includes/class-enforms-templates.php:94
+msgid "Priority"
+msgstr ""
+
+#: includes/class-enforms-templates.php:94
+msgid "Low"
+msgstr ""
+
+#: includes/class-enforms-templates.php:94
+msgid "Normal"
+msgstr ""
+
+#: includes/class-enforms-templates.php:94
+msgid "High"
+msgstr ""
+
+#: includes/class-enforms-templates.php:94
+msgid "Urgent"
+msgstr ""
+
+#: includes/class-enforms-templates.php:96
+msgid "Describe the problem"
+msgstr ""
+
+#: includes/class-enforms-templates.php:99
+msgid "Open ticket"
+msgstr ""
+
+#: includes/class-enforms-templates.php:102
+msgid "Event registration"
+msgstr ""
+
+#: includes/class-enforms-templates.php:104
+msgid "Attendee, tickets and dietary needs."
+msgstr ""
+
+#: includes/class-enforms-templates.php:107
+msgid "Number of tickets"
+msgstr ""
+
+#: includes/class-enforms-templates.php:108
+msgid "Dietary needs"
+msgstr ""
+
+#: includes/class-enforms-templates.php:108
+msgid "Vegetarian"
+msgstr ""
+
+#: includes/class-enforms-templates.php:108
+msgid "Vegan"
+msgstr ""
+
+#: includes/class-enforms-templates.php:108
+msgid "Gluten free"
+msgstr ""
+
+#: includes/class-enforms-templates.php:111
+msgid "Register"
+msgstr ""
+
+#: views/builder.php:12
+msgid "This form does not exist."
+msgstr ""
+
+#: views/builder.php:19
+#: views/forms.php:52
+msgid "Preview"
+msgstr ""
+
+#: views/builder.php:20
+msgid "Save"
+msgstr ""
+
+#: views/builder.php:23
+msgid "Fields"
+msgstr ""
+
+#: views/entries.php:27
+msgid "Everything people sent through your forms."
+msgstr ""
+
+#: views/entries.php:40
+msgid "All"
+msgstr ""
+
+#: views/entries.php:40
+msgid "Unread"
+msgstr ""
+
+#: views/entries.php:40
+msgid "Read"
+msgstr ""
+
+#: views/entries.php:40
+msgid "Starred"
+msgstr ""
+
+#: views/entries.php:40
+#: views/entries.php:85
+#: views/entry.php:120
+msgid "Spam"
+msgstr ""
+
+#: views/entries.php:44
+msgid "Search answers"
+msgstr ""
+
+#: views/entries.php:48
+msgid "Export CSV"
+msgstr ""
+
+#: views/entries.php:50
+msgid "Choose a form to export its entries."
+msgstr ""
+
+#: views/entries.php:54
+msgid "No entries here yet."
+msgstr ""
+
+#: views/entries.php:63
+msgid "Select all"
+msgstr ""
+
+#: views/entries.php:65
+msgid "Summary"
+msgstr ""
+
+#: views/entries.php:80
+msgid "Select"
+msgstr ""
+
+#: views/entries.php:84
+msgid "New"
+msgstr ""
+
+#: views/entries.php:96
+msgid "Mark as read"
+msgstr ""
+
+#: views/entries.php:97
+#: views/entry.php:116
+msgid "Mark as unread"
+msgstr ""
+
+#: views/entries.php:98
+#: views/entry.php:115
+msgid "Star"
+msgstr ""
+
+#: views/entries.php:99
+#: views/entry.php:115
+msgid "Remove star"
+msgstr ""
+
+#: views/entries.php:100
+msgid "Mark as spam"
+msgstr ""
+
+#: views/entries.php:103
+msgid "Apply"
+msgstr ""
+
+#. translators: %d: entries
+#: views/entries.php:105
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: entry number
+#: views/entry.php:35
+msgid "Entry #%d"
+msgstr ""
+
+#: views/entry.php:40
+msgid "This entry no longer exists."
+msgstr ""
+
+#: views/entry.php:45
+msgid "Answers"
+msgstr ""
+
+#: views/entry.php:87
+msgid "Private notes"
+msgstr ""
+
+#: views/entry.php:94
+msgid "Only your team sees these notes: call back on Monday, quote sent…"
+msgstr ""
+
+#: views/entry.php:95
+msgid "Save notes"
+msgstr ""
+
+#: views/entry.php:102
+msgid "Details"
+msgstr ""
+
+#: views/entry.php:107
+msgid "User"
+msgstr ""
+
+#: views/entry.php:112
+msgid "Reply by email"
+msgstr ""
+
+#: views/entry.php:118
+msgid "Not spam"
+msgstr ""
+
+#: views/forms.php:12
+#: views/forms.php:23
+#: views/new.php:11
+msgid "New form"
+msgstr ""
+
+#: views/forms.php:15
+msgid "Build forms by dragging fields, and receive every answer in your dashboard and your inbox."
+msgstr ""
+
+#: views/forms.php:21
+msgid "Create your first form"
+msgstr ""
+
+#: views/forms.php:22
+msgid "Start from a template (contact, quote, survey…) or from scratch. It takes a minute."
+msgstr ""
+
+#: views/forms.php:30
+msgid "Shortcode"
+msgstr ""
+
+#: views/forms.php:32
+msgid "Created"
+msgstr ""
+
+#: views/forms.php:44
+msgid "Copy"
+msgstr ""
+
+#. translators: %d: unread entries
+#: views/forms.php:47
+msgid "%d new"
+msgid_plural "%d new"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/forms.php:51
+msgid "Edit"
+msgstr ""
+
+#: views/help.php:11
+msgid "Build, publish and manage your forms."
+msgstr ""
+
+#: views/help.php:13
+msgid "Full documentation"
+msgstr ""
+
+#: views/help.php:15
+msgid "Step-by-step guides for every feature, with examples, on our documentation site."
+msgstr ""
+
+#: views/help.php:16
+msgid "Open the documentation"
+msgstr ""
+
+#: views/help.php:22
+msgid "Getting started"
+msgstr ""
+
+#: views/help.php:25
+msgid "Enwebs Form Builder › Add new: choose a template or a blank form."
+msgstr ""
+
+#: views/help.php:26
+msgid "Click or drag fields from the left. Click a field to change its label, options and width; drag it to reorder."
+msgstr ""
+
+#: views/help.php:27
+msgid "In the Emails tab choose who receives each entry, and turn on the auto-reply if you want."
+msgstr ""
+
+#: views/help.php:28
+msgid "Save and add the form to a page: with the \"Enwebs Form Builder\" block or the shortcode [enform id=\"…\"]. In Elementor, Divi, Beaver Builder, Bricks and WPBakery look for the \"Enwebs Form Builder\" element."
+msgstr ""
+
+#: views/help.php:35
+msgid "Use them in email subjects and messages, and in the success message:"
+msgstr ""
+
+#: views/help.php:41
+msgid "Default values of fields also accept {user_email}, {user_name}, {page_title}, {page_url} and {query:param} (prefill from the page address, e.g. ?plan=pro)."
+msgstr ""
+
+#: views/help.php:47
+msgid "Questions"
+msgstr ""
+
+#: views/help.php:50
+msgid "I don't receive the emails."
+msgstr ""
+
+#: views/help.php:51
+msgid "Entries are always saved in Enwebs Form Builder › Entries. For reliable emails, send them through SMTP with our free EnMail SMTP plugin."
+msgstr ""
+
+#: views/help.php:52
+msgid "I get spam."
+msgstr ""
+
+#: views/help.php:53
+msgid "Add Cloudflare Turnstile (free and invisible for most visitors) in Settings."
+msgstr ""
+
+#: views/help.php:54
+msgid "Does it work with page cache?"
+msgstr ""
+
+#: views/help.php:55
+msgid "Yes. Forms don't depend on values that expire, so cached pages keep working."
+msgstr ""
+
+#: views/help.php:56
+msgid "And without JavaScript?"
+msgstr ""
+
+#: views/help.php:57
+msgid "Forms still work: the page reloads and shows the result."
+msgstr ""
+
+#: views/new.php:11
+msgid "Choose a template. You can change everything afterwards."
+msgstr ""
+
+#. translators: %d: number of fields
+#: views/new.php:24
+msgid "%d field"
+msgid_plural "%d fields"
+msgstr[0] ""
+msgstr[1] ""
+
+#: views/pro.php:24
+msgid "Enwebs Suite Pro add-on"
+msgstr ""
+
+#: views/pro.php:31
+#: views/suite.php:48
+msgid "Get Enwebs Suite Pro"
+msgstr ""
+
+#: views/pro.php:32
+msgid "Enwebs Suite Pro is a separate plugin. Already bought it? Download it from your account and upload it in Plugins › Add New."
+msgstr ""
+
+#: views/pro.php:32
+msgid "Upload plugin"
+msgstr ""
+
+#: views/settings.php:12
+msgid "Saved. Leave empty to keep it."
+msgstr ""
+
+#: views/settings.php:16
+msgid "Spam protection and privacy for every form."
+msgstr ""
+
+#: views/settings.php:24
+msgid "Spam protection"
+msgstr ""
+
+#: views/settings.php:26
+msgid "Every form already has invisible protection: a trap field for bots and a minimum time to fill it in. Add a CAPTCHA only if spam still gets through."
+msgstr ""
+
+#: views/settings.php:28
+msgid "CAPTCHA"
+msgstr ""
+
+#: views/settings.php:30
+msgid "None (invisible protection only)"
+msgstr ""
+
+#: views/settings.php:37
+msgid "Turnstile site key"
+msgstr ""
+
+#: views/settings.php:38
+msgid "Turnstile secret key"
+msgstr ""
+
+#: views/settings.php:41
+msgid "reCAPTCHA v2 site key"
+msgstr ""
+
+#: views/settings.php:42
+msgid "reCAPTCHA v2 secret key"
+msgstr ""
+
+#: views/settings.php:45
+msgid "reCAPTCHA v3 site key"
+msgstr ""
+
+#: views/settings.php:46
+msgid "reCAPTCHA v3 secret key"
+msgstr ""
+
+#: views/settings.php:55
+msgid "Save the visitor's IP address"
+msgstr ""
+
+#: views/settings.php:55
+msgid "Useful against abuse. Turn it off if you prefer not to store it."
+msgstr ""
+
+#: views/settings.php:57
+msgid "Delete entries older than (days)"
+msgstr ""
+
+#: views/settings.php:59
+msgid "0 keeps them forever."
+msgstr ""
+
+#: views/settings.php:63
+msgid "Save settings"
+msgstr ""
+
+#: views/suite.php:21
+msgid "13 premium admin templates, menu editor, role profiles, dashboard builder and full white label"
+msgstr ""
+
+#: views/suite.php:22
+msgid "Backups to Google Drive, Dropbox, OneDrive and S3, unlimited schedules, encryption and staging sites"
+msgstr ""
+
+#: views/suite.php:23
+msgid "10 more login designs, social login, two-step verification, login modals and login security"
+msgstr ""
+
+#: views/suite.php:24
+msgid "12 email APIs, a backup connection, a full email log with resend and failure alerts"
+msgstr ""
+
+#: views/suite.php:25
+msgid "Delay JavaScript, AVIF images, local Google Fonts, video facades, CDN and Cloudflare"
+msgstr ""
+
+#: views/suite.php:26
+msgid "Cookie scanner, rules by country, consent statistics and more banner designs"
+msgstr ""
+
+#: views/suite.php:27
+msgid "Early firewall, country blocking, IP reputation, file monitoring and instant alerts"
+msgstr ""
+
+#: views/suite.php:28
+msgid "SMS and WhatsApp campaigns with 14 providers, replies inbox and campaigns through email APIs"
+msgstr ""
+
+#: views/suite.php:29
+msgid "Conditional logic, multi-step forms, file and signature fields, webhooks, Mailchimp and Brevo"
+msgstr ""
+
+#: views/suite.php:30
+msgid "Rich results schema, local business, redirects with a 404 log, content analysis and Search Console"
+msgstr ""
+
+#: views/suite.php:31
+msgid "13 more payment gateways, deposits, coupons, SMS reminders, staff and calendar sync"
+msgstr ""
+
+#: views/suite.php:32
+msgid "10 designs, countdown timers, a spin-to-win wheel, A/B tests and advanced targeting"
+msgstr ""
+
+#: views/suite.php:33
+msgid "Goals and funnels, WooCommerce revenue, campaign results and email reports"
+msgstr ""
+
+#: views/suite.php:34
+msgid "Several signers in order, reminders, SMS code and fingerprint checks, payment on signing and recurring invoices"
+msgstr ""
+
+#. translators: 1: name of this plugin, 2: number of plugins
+#: views/suite.php:46
+msgid "Enwebs Suite Pro unlocks the Pro features of %1$s and of every other Enwebs plugin you install: %2$d plugins, one license."
+msgstr ""
+
+#: views/suite.php:49
+msgid "Install it next to your Enwebs plugins and activate your license key. Your settings are kept. Includes automatic updates and priority support."
+msgstr ""
+
+#: views/suite.php:49
+msgid "Already bought it? Upload the plugin"
+msgstr ""
+
+#. translators: %s: name of this plugin
+#: views/suite.php:62
+msgid "What Pro adds to %s"
+msgstr ""
+
+#: views/suite.php:75
+msgid "Every Enwebs plugin, one license"
+msgstr ""
+
+#: views/suite.php:76
+msgid "The free plugins are complete on their own. With Enwebs Suite Pro each one you install gets its Pro features, marked with a gold crown in its menu."
+msgstr ""
+
+#: views/suite.php:91
+msgid "This plugin"
+msgstr ""
+
+#: views/suite.php:93
+msgid "Installed"
+msgstr ""
+
+#: views/suite.php:95
+msgid "Get the free plugin"
+msgstr ""
+
+#: views/suite.php:104
+msgid "One price for all of them"
+msgstr ""
+
+#: views/suite.php:105
+msgid "Plans for 1 site, 3 sites or unlimited sites, with updates and support."
+msgstr ""
+
+#: views/suite.php:107
+msgid "See plans"
+msgstr ""
